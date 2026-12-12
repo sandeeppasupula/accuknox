@@ -1,9 +1,7 @@
 import csv
 import sqlite3
 
-# Assumptions:
-# - users.csv is kept in the same folder with columns: name,email
-# - Inserting everything into users_info.db
+
 
 conn = sqlite3.connect("users_info.db")
 cur = conn.cursor()
