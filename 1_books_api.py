@@ -1,10 +1,6 @@
 import sqlite3
 import requests
 
-# Assumptions:
-# - Pulling sample book data from Open Library API just so we have real JSON to work with.
-# - Saving title, first author, and first publish year into a local sqlite file.
-
 resp = requests.get("https://openlibrary.org/search.json?q=python&limit=5")
 res_json = resp.json()
 
