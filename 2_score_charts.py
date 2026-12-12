@@ -2,16 +2,14 @@
 import requests
 import matplotlib.pyplot as plt
 
-# Assumptions:
-# - Since there is no public student marks API here, using dummy student score data if request fails.
-# - Scores are out of 100 and plotted as a basic bar chart.
+.
 
 endpoint = "https://httpbin.org/json"
 
 try:
     r = requests.get(endpoint, timeout=3)
     _ = r.json()
-    # Using sample marks list because httpbin doesn't contain student test scores
+   
     students = [
         {"name": "Sandeep", "score": 82},
         {"name": "Tarun", "score": 75},
